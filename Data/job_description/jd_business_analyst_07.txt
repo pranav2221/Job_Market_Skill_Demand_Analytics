@@ -1,0 +1,3 @@
+Analyze business metrics and create performance reports.
+Strong Excel and SQL skills are required.
+Experience with visualization is a plus.

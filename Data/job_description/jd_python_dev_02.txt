@@ -1,0 +1,3 @@
+The Python Developer will work on server-side application logic.
+Strong Python programming skills are required.
+Experience with databases and APIs is preferred.

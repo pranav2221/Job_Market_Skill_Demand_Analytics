@@ -1,0 +1,3 @@
+Work on infrastructure management and automation.
+Required skills include CI/CD and system monitoring.
+Knowledge of containerization is beneficial.

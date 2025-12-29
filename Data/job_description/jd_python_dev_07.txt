@@ -1,0 +1,3 @@
+Build and maintain backend components using Python.
+Experience with SQL and REST APIs is required.
+Knowledge of scalable system design is a plus.

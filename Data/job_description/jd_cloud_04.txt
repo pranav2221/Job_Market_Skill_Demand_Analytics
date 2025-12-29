@@ -1,0 +1,3 @@
+Support cloud-based application deployments.
+Strong cloud engineering skills are required.
+Experience with monitoring and logging tools is preferred.

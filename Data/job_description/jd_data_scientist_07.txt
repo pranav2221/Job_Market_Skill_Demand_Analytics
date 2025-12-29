@@ -1,0 +1,3 @@
+Develop analytical models and insights from large datasets.
+Strong Python and statistics skills are required.
+Experience with feature engineering is preferred.

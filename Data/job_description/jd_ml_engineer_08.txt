@@ -1,0 +1,3 @@
+Build machine learning models for business use cases.
+Strong Python and modeling skills are required.
+Experience with data analysis is preferred.

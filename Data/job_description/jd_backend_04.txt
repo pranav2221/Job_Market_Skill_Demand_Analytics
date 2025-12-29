@@ -1,0 +1,3 @@
+Maintain and improve backend systems.
+Strong understanding of server-side development is required.
+Experience with performance optimization is preferred.

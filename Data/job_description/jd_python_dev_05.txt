@@ -1,0 +1,3 @@
+Work on backend development using Python.
+Required skills include Python, databases, and API integration.
+Knowledge of deployment basics is preferred.

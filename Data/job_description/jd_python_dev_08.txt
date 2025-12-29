@@ -1,0 +1,3 @@
+Develop backend logic and services in Python.
+Strong Python and database skills are required.
+Experience working in team environments is expected.

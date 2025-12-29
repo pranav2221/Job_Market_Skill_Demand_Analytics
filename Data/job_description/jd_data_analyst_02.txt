@@ -1,0 +1,3 @@
+Perform data cleaning, analysis, and reporting tasks.
+Strong skills in SQL, Excel, and data visualization are required.
+Experience with Python is preferred.

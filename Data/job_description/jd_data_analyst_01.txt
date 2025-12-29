@@ -1,0 +1,3 @@
+Analyze business data using SQL and Python to generate insights.
+Create dashboards and reports using Power BI or similar tools.
+Work closely with stakeholders to support decision-making.

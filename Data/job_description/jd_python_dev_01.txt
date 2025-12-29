@@ -1,0 +1,3 @@
+We are looking for a Python Developer to build backend applications.
+Required skills include Python, SQL, and basic backend frameworks.
+The role involves writing clean and maintainable code.

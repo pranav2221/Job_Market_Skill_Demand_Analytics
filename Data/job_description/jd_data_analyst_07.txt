@@ -1,0 +1,3 @@
+Create insights and reports using business data.
+Skills required include SQL, Python, and Excel.
+Experience with visualization tools is preferred.

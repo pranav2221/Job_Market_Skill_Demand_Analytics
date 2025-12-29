@@ -1,0 +1,3 @@
+Build data-driven solutions using machine learning.
+Required skills include Python and statistical analysis.
+Experience with business data is a plus.

@@ -1,0 +1,3 @@
+We are hiring a Cloud Engineer to manage cloud infrastructure.
+Required skills include cloud platforms and system administration.
+Experience with monitoring tools is preferred.

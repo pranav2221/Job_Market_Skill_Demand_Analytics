@@ -1,0 +1,3 @@
+Build reliable backend components.
+Strong backend programming skills are required.
+Experience with APIs and databases is expected.

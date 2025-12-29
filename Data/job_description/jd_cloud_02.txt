@@ -1,0 +1,3 @@
+The Cloud Engineer will design and maintain cloud solutions.
+Strong knowledge of cloud services is required.
+Experience with cost optimization is a plus.

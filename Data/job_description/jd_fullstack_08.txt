@@ -1,0 +1,3 @@
+Design and implement full stack solutions.
+Strong knowledge of web technologies is required.
+Experience with system integration is a plus.

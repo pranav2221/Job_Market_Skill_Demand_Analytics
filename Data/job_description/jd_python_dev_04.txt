@@ -1,0 +1,3 @@
+The role involves developing and maintaining Python applications.
+Strong understanding of Python and backend concepts is required.
+Experience with frameworks is a plus.

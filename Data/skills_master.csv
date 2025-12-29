@@ -1,0 +1,61 @@
+skill,category
+Python,Programming
+SQL,Database
+Excel,Productivity
+Power BI,Visualization
+Tableau,Visualization
+Statistics,Analytics
+Machine Learning,AI
+Data Analysis,Analytics
+Data Visualization,Analytics
+Pandas,Library
+NumPy,Library
+Scikit-learn,Library
+Deep Learning,AI
+NLP,AI
+TensorFlow,Library
+PyTorch,Library
+Java,Programming
+Spring,Framework
+JavaScript,Programming
+HTML,Frontend
+CSS,Frontend
+React,Frontend
+Angular,Frontend
+Node.js,Backend
+Django,Framework
+Flask,Framework
+REST API,Backend
+Git,Version Control
+Linux,OS
+Docker,DevOps
+Kubernetes,DevOps
+CI/CD,DevOps
+AWS,Cloud
+Azure,Cloud
+GCP,Cloud
+Cloud Computing,Cloud
+DevOps,DevOps
+Backend Development,Backend
+Frontend Development,Frontend
+Full Stack Development,Full Stack
+Django,Framework
+Flask,Framework
+REST,Backend
+REST API,Backend
+AWS,Cloud
+Azure,Cloud
+GCP,Cloud
+Docker,DevOps
+Kubernetes,DevOps
+Linux,OS
+Git,Version Control
+Backend Development,Backend
+Frontend Development,Frontend
+Full Stack Development,Full Stack
+JavaScript,Programming
+React,Frontend
+Angular,Frontend
+Node.js,Backend
+Cloud Computing,Cloud
+DevOps,DevOps

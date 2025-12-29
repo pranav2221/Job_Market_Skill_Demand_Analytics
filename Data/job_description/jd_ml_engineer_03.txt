@@ -1,0 +1,3 @@
+Work on training and tuning machine learning models.
+Required skills include Python and ML techniques.
+Experience with data pipelines is beneficial.

@@ -1,0 +1,3 @@
+Work on full stack web development projects.
+Experience with frontend frameworks and backend logic is required.
+Knowledge of APIs and databases is preferred.

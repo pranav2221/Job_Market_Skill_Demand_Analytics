@@ -1,0 +1,3 @@
+The Backend Developer will focus on application logic and performance.
+Strong backend development skills are required.
+Experience with databases is expected.

@@ -1,0 +1,3 @@
+Manage CI/CD pipelines and infrastructure automation.
+Required skills include scripting and deployment tools.
+Experience with monitoring systems is a plus.

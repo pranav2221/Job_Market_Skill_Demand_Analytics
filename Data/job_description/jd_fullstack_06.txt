@@ -1,0 +1,3 @@
+Develop scalable web applications across frontend and backend.
+Strong programming and debugging skills are required.
+Experience with deployment is beneficial.

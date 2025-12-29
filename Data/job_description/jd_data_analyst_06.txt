@@ -1,0 +1,3 @@
+Work on data extraction, analysis, and dashboard creation.
+Strong SQL and Power BI skills are required.
+Experience with Python is a plus.

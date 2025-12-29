@@ -1,0 +1,3 @@
+Ensure smooth deployments and system availability.
+Strong DevOps and troubleshooting skills are required.
+Experience with cloud platforms is expected.

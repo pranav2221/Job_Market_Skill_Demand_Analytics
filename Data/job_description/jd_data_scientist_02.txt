@@ -1,0 +1,3 @@
+Develop machine learning models to solve business problems.
+Skills required include Python, statistics, and data analysis.
+Experience with model evaluation techniques is preferred.

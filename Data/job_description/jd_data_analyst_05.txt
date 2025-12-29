@@ -1,0 +1,3 @@
+Support data-driven decisions through analysis and reporting.
+Required skills include SQL, Excel, and data visualization.
+Python experience is preferred.

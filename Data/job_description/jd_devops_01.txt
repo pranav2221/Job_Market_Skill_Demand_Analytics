@@ -1,0 +1,3 @@
+We are looking for a DevOps Engineer to manage deployments.
+Required skills include CI/CD and automation tools.
+Experience with cloud platforms is preferred.

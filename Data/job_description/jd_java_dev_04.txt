@@ -1,0 +1,3 @@
+The role involves maintaining and enhancing Java applications.
+Strong understanding of Java and OOP concepts is required.
+Experience with backend systems is preferred.

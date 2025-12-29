@@ -1,0 +1,3 @@
+Develop dashboards and automated reports for business teams.
+Required skills include SQL, Power BI, and Excel.
+Knowledge of statistics is a plus.

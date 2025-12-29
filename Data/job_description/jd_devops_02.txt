@@ -1,0 +1,3 @@
+The DevOps Engineer will support infrastructure and deployment pipelines.
+Strong knowledge of automation and monitoring is required.
+Experience with cloud services is expected.

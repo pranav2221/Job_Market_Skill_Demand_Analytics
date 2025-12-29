@@ -1,0 +1,128 @@
+job_file,role,skill,category
+jd_backend_02.txt,Backend Developer,Backend Development,Backend
+jd_backend_02.txt,Backend Developer,Backend Development,Backend
+jd_backend_03.txt,Backend Developer,SQL,Database
+jd_backend_05.txt,Backend Developer,Backend Development,Backend
+jd_backend_05.txt,Backend Developer,Backend Development,Backend
+jd_business_analyst_01.txt,Unknown,SQL,Database
+jd_business_analyst_01.txt,Unknown,Excel,Productivity
+jd_business_analyst_02.txt,Unknown,SQL,Database
+jd_business_analyst_02.txt,Unknown,Excel,Productivity
+jd_business_analyst_02.txt,Unknown,Data Analysis,Analytics
+jd_business_analyst_03.txt,Unknown,SQL,Database
+jd_business_analyst_03.txt,Unknown,Excel,Productivity
+jd_business_analyst_04.txt,Unknown,Excel,Productivity
+jd_business_analyst_04.txt,Unknown,Data Analysis,Analytics
+jd_business_analyst_05.txt,Unknown,SQL,Database
+jd_business_analyst_05.txt,Unknown,Excel,Productivity
+jd_business_analyst_06.txt,Unknown,SQL,Database
+jd_business_analyst_06.txt,Unknown,Excel,Productivity
+jd_business_analyst_07.txt,Unknown,SQL,Database
+jd_business_analyst_07.txt,Unknown,Excel,Productivity
+jd_business_analyst_08.txt,Unknown,SQL,Database
+jd_business_analyst_08.txt,Unknown,Excel,Productivity
+jd_data_analyst_01.txt,Unknown,Python,Programming
+jd_data_analyst_01.txt,Unknown,SQL,Database
+jd_data_analyst_01.txt,Unknown,Power BI,Visualization
+jd_data_analyst_02.txt,Unknown,Python,Programming
+jd_data_analyst_02.txt,Unknown,SQL,Database
+jd_data_analyst_02.txt,Unknown,Excel,Productivity
+jd_data_analyst_02.txt,Unknown,Data Visualization,Analytics
+jd_data_analyst_03.txt,Unknown,SQL,Database
+jd_data_analyst_03.txt,Unknown,Excel,Productivity
+jd_data_analyst_03.txt,Unknown,Power BI,Visualization
+jd_data_analyst_03.txt,Unknown,Statistics,Analytics
+jd_data_analyst_04.txt,Unknown,Python,Programming
+jd_data_analyst_04.txt,Unknown,SQL,Database
+jd_data_analyst_05.txt,Unknown,Python,Programming
+jd_data_analyst_05.txt,Unknown,SQL,Database
+jd_data_analyst_05.txt,Unknown,Excel,Productivity
+jd_data_analyst_05.txt,Unknown,Data Visualization,Analytics
+jd_data_analyst_06.txt,Unknown,Python,Programming
+jd_data_analyst_06.txt,Unknown,SQL,Database
+jd_data_analyst_06.txt,Unknown,Power BI,Visualization
+jd_data_analyst_07.txt,Unknown,Python,Programming
+jd_data_analyst_07.txt,Unknown,SQL,Database
+jd_data_analyst_07.txt,Unknown,Excel,Productivity
+jd_data_analyst_08.txt,Unknown,SQL,Database
+jd_data_analyst_08.txt,Unknown,Excel,Productivity
+jd_data_analyst_08.txt,Unknown,Power BI,Visualization
+jd_data_analyst_08.txt,Unknown,Statistics,Analytics
+jd_data_scientist_01.txt,Data Scientist,Python,Programming
+jd_data_scientist_01.txt,Data Scientist,Statistics,Analytics
+jd_data_scientist_01.txt,Data Scientist,Machine Learning,AI
+jd_data_scientist_02.txt,Data Scientist,Python,Programming
+jd_data_scientist_02.txt,Data Scientist,Statistics,Analytics
+jd_data_scientist_02.txt,Data Scientist,Machine Learning,AI
+jd_data_scientist_02.txt,Data Scientist,Data Analysis,Analytics
+jd_data_scientist_03.txt,Data Scientist,Python,Programming
+jd_data_scientist_03.txt,Data Scientist,Pandas,Library
+jd_data_scientist_03.txt,Data Scientist,NumPy,Library
+jd_data_scientist_04.txt,Data Scientist,Python,Programming
+jd_data_scientist_04.txt,Data Scientist,Machine Learning,AI
+jd_data_scientist_05.txt,Data Scientist,Python,Programming
+jd_data_scientist_05.txt,Data Scientist,Statistics,Analytics
+jd_data_scientist_06.txt,Data Scientist,Python,Programming
+jd_data_scientist_07.txt,Data Scientist,Python,Programming
+jd_data_scientist_07.txt,Data Scientist,Statistics,Analytics
+jd_data_scientist_08.txt,Data Scientist,Python,Programming
+jd_data_scientist_08.txt,Data Scientist,Statistics,Analytics
+jd_devops_01.txt,DevOps Engineer,CI/CD,DevOps
+jd_devops_01.txt,DevOps Engineer,DevOps,DevOps
+jd_devops_01.txt,DevOps Engineer,DevOps,DevOps
+jd_devops_02.txt,DevOps Engineer,DevOps,DevOps
+jd_devops_02.txt,DevOps Engineer,DevOps,DevOps
+jd_devops_03.txt,DevOps Engineer,CI/CD,DevOps
+jd_devops_04.txt,DevOps Engineer,DevOps,DevOps
+jd_devops_04.txt,DevOps Engineer,DevOps,DevOps
+jd_devops_05.txt,DevOps Engineer,CI/CD,DevOps
+jd_devops_06.txt,DevOps Engineer,DevOps,DevOps
+jd_devops_06.txt,DevOps Engineer,DevOps,DevOps
+jd_devops_08.txt,DevOps Engineer,DevOps,DevOps
+jd_devops_08.txt,DevOps Engineer,DevOps,DevOps
+jd_fullstack_03.txt,Full Stack Developer,SQL,Database
+jd_java_dev_01.txt,Java Developer,SQL,Database
+jd_java_dev_01.txt,Java Developer,Java,Programming
+jd_java_dev_02.txt,Java Developer,Java,Programming
+jd_java_dev_03.txt,Java Developer,SQL,Database
+jd_java_dev_03.txt,Java Developer,Java,Programming
+jd_java_dev_04.txt,Java Developer,Java,Programming
+jd_java_dev_05.txt,Java Developer,Java,Programming
+jd_java_dev_05.txt,Java Developer,Backend Development,Backend
+jd_java_dev_05.txt,Java Developer,Backend Development,Backend
+jd_java_dev_06.txt,Java Developer,Java,Programming
+jd_java_dev_07.txt,Java Developer,SQL,Database
+jd_java_dev_07.txt,Java Developer,Java,Programming
+jd_java_dev_07.txt,Java Developer,Backend Development,Backend
+jd_java_dev_07.txt,Java Developer,Backend Development,Backend
+jd_java_dev_08.txt,Java Developer,Java,Programming
+jd_ml_engineer_01.txt,Machine Learning Engineer,Python,Programming
+jd_ml_engineer_01.txt,Machine Learning Engineer,Machine Learning,AI
+jd_ml_engineer_02.txt,Machine Learning Engineer,Python,Programming
+jd_ml_engineer_03.txt,Machine Learning Engineer,Python,Programming
+jd_ml_engineer_03.txt,Machine Learning Engineer,Machine Learning,AI
+jd_ml_engineer_04.txt,Machine Learning Engineer,Python,Programming
+jd_ml_engineer_04.txt,Machine Learning Engineer,Machine Learning,AI
+jd_ml_engineer_05.txt,Machine Learning Engineer,Python,Programming
+jd_ml_engineer_05.txt,Machine Learning Engineer,Machine Learning,AI
+jd_ml_engineer_06.txt,Machine Learning Engineer,Python,Programming
+jd_ml_engineer_06.txt,Machine Learning Engineer,Statistics,Analytics
+jd_ml_engineer_07.txt,Machine Learning Engineer,Python,Programming
+jd_ml_engineer_08.txt,Machine Learning Engineer,Python,Programming
+jd_ml_engineer_08.txt,Machine Learning Engineer,Machine Learning,AI
+jd_ml_engineer_08.txt,Machine Learning Engineer,Data Analysis,Analytics
+jd_python_dev_01.txt,Python Developer,Python,Programming
+jd_python_dev_01.txt,Python Developer,SQL,Database
+jd_python_dev_02.txt,Python Developer,Python,Programming
+jd_python_dev_03.txt,Python Developer,Python,Programming
+jd_python_dev_03.txt,Python Developer,SQL,Database
+jd_python_dev_03.txt,Python Developer,REST,Backend
+jd_python_dev_04.txt,Python Developer,Python,Programming
+jd_python_dev_05.txt,Python Developer,Python,Programming
+jd_python_dev_05.txt,Python Developer,Backend Development,Backend
+jd_python_dev_05.txt,Python Developer,Backend Development,Backend
+jd_python_dev_06.txt,Python Developer,Python,Programming
+jd_python_dev_07.txt,Python Developer,Python,Programming
+jd_python_dev_07.txt,Python Developer,SQL,Database
+jd_python_dev_07.txt,Python Developer,REST,Backend
+jd_python_dev_08.txt,Python Developer,Python,Programming

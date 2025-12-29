@@ -1,0 +1,3 @@
+Work on backend architecture and services.
+Required skills include backend development and database management.
+Knowledge of scalability concepts is beneficial.

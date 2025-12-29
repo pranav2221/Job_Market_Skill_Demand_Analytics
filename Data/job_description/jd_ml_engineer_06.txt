@@ -1,0 +1,3 @@
+Support ML model development and optimization.
+Strong Python and ML skills are required.
+Knowledge of statistics is beneficial.

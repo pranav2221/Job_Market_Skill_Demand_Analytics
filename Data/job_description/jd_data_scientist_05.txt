@@ -1,0 +1,3 @@
+Analyze structured data and develop predictive insights.
+Strong skills in Python, statistics, and ML are required.
+Experience with visualization tools is beneficial.

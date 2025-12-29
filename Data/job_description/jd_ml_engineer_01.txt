@@ -1,0 +1,3 @@
+Develop and optimize machine learning models using Python.
+Experience with data preprocessing and ML algorithms is required.
+Knowledge of model deployment concepts is a plus.

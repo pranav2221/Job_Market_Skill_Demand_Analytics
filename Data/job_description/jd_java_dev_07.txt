@@ -1,0 +1,3 @@
+Build scalable backend systems using Java.
+Experience with SQL and backend development is required.
+Knowledge of system performance optimization is a plus.

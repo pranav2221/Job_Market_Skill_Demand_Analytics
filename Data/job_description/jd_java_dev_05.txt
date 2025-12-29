@@ -1,0 +1,3 @@
+Work on backend development using Java.
+Required skills include Java, databases, and debugging.
+Experience with APIs is beneficial.

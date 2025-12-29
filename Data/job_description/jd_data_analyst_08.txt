@@ -1,0 +1,3 @@
+Analyze operational data and prepare management reports.
+Required skills include SQL, Excel, and Power BI.
+Knowledge of statistics is beneficial.

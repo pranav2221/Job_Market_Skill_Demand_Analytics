@@ -1,0 +1,3 @@
+Design and improve ML models for analytics solutions.
+Required skills include Python and machine learning.
+Experience with feature engineering is preferred.

@@ -1,0 +1,3 @@
+Manage cloud resources and infrastructure.
+Required skills include cloud platforms and automation.
+Experience with security best practices is expected.

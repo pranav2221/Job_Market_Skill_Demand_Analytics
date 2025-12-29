@@ -1,0 +1,3 @@
+Implement machine learning workflows end to end.
+Strong Python and algorithm knowledge is required.
+Experience with monitoring models is a plus.

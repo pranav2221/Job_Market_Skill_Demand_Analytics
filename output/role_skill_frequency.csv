@@ -1,0 +1,30 @@
+role,skill,frequency
+Backend Developer,Backend Development,4
+Backend Developer,SQL,1
+Data Scientist,Python,8
+Data Scientist,Statistics,5
+Data Scientist,Machine Learning,3
+Data Scientist,Data Analysis,1
+Data Scientist,NumPy,1
+Data Scientist,Pandas,1
+DevOps Engineer,DevOps,10
+DevOps Engineer,CI/CD,3
+Full Stack Developer,SQL,1
+Java Developer,Java,8
+Java Developer,Backend Development,4
+Java Developer,SQL,3
+Machine Learning Engineer,Python,8
+Machine Learning Engineer,Machine Learning,5
+Machine Learning Engineer,Data Analysis,1
+Machine Learning Engineer,Statistics,1
+Python Developer,Python,8
+Python Developer,SQL,3
+Python Developer,Backend Development,2
+Python Developer,REST,2
+Unknown,SQL,15
+Unknown,Excel,13
+Unknown,Python,6
+Unknown,Power BI,4
+Unknown,Data Analysis,2
+Unknown,Data Visualization,2
+Unknown,Statistics,2

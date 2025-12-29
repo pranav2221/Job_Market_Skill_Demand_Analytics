@@ -1,0 +1,3 @@
+Develop backend solutions for web applications.
+Strong backend and database skills are required.
+Experience with deployment is a plus.

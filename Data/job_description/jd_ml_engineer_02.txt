@@ -1,0 +1,3 @@
+Build scalable ML solutions for production use.
+Strong Python and ML knowledge is required.
+Experience with model evaluation is expected.
